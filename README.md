@@ -1,5 +1,10 @@
 ﻿# LabSec3 - Burp Suite et proxy Android
 
+
+## Auteur
+
+CHARRAJ Mouad
+
 ## Objectif
 
 Ce lab montre la configuration de Burp Suite comme proxy pour observer le trafic d'un emulateur Android. Le travail reste limite a l'observation du trafic et a la lecture des requetes.
@@ -15,6 +20,11 @@ Dans Burp, l'onglet HTTP history permet de verifier que les requetes passent bie
 Pour l'interception active, le mode Intercept est utilise seulement pendant une courte sequence. La requete est observee, puis l'interception est desactivee afin de garder un environnement stable.
 
 La partie HTTPS est abordee par le principe du certificat CA de laboratoire. Ce certificat sert uniquement dans l'emulateur de test et ne doit pas etre conserve apres le lab.
+
+
+## Auteur
+
+CHARRAJ Mouad
 
 ## Preuves
 
@@ -63,3 +73,8 @@ L'ecran de certificat montre la partie liee a HTTPS. Le certificat CA de labo se
 ## Resultat
 
 Burp Suite recoit le trafic de l'emulateur Android. Les requetes HTTP sont visibles dans l'historique et peuvent etre analysees sans modifier le trafic.
+
+
+## Auteur
+
+CHARRAJ Mouad
